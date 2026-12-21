@@ -13,7 +13,7 @@ I build production-grade backend systems — REST APIs, real-time WebSocket apps
 - 🧩 Competitive programmer — 600+ problems solved across LeetCode, Codeforces, AtCoder
 - 📬 Open to backend internships and entry-level roles
 
-📧 [rahman23105101275@diu.edu.bd](mailto:rahman23105101275@diu.edu.bd) · 🔗 [LinkedIn](https://www.linkedin.com/in/mdnaimurrahman36) · 📄 [Resume](https://drive.google.com/file/d/1SokoiyyVxkKuoUXbBNSlTI945ozbRdZP/view?usp=drive_link)
+📧 [rahman23105101275@diu.edu.bd](mailto:rahman23105101275@diu.edu.bd) · 🔗 [LinkedIn](https://www.linkedin.com/in/mdnaimurrahman36) · 📄 [Resume](https://drive.google.com/file/d/1KaEUAjcW7cgHmBdPD3WYMyTdqVk3RpqZ/view?usp=drive_link)
 
 
 ---
